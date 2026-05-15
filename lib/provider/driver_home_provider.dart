@@ -588,6 +588,7 @@ class DriverHomeProvider extends ChangeNotifier {
 
                 ),
               ),
+              const SizedBox(height: 20),
             ],
           ),
         );
@@ -682,7 +683,7 @@ class DriverHomeProvider extends ChangeNotifier {
                 ),
               ),
 
-              const SizedBox(height: 10),
+              const SizedBox(height: 20),
             ],
           ),
         ),   onWillPop: () async => false,);
@@ -787,7 +788,7 @@ class DriverHomeProvider extends ChangeNotifier {
                         ],
                       ),
 
-                      const SizedBox(height: 10),
+                      const SizedBox(height: 20),
                     ],
                   ),
                 );
@@ -843,7 +844,7 @@ class DriverHomeProvider extends ChangeNotifier {
                 },
               ),
 
-              const SizedBox(height: 10),
+              const SizedBox(height: 20),
             ],
           ),
         ), onWillPop: () async => false);
@@ -944,7 +945,7 @@ class DriverHomeProvider extends ChangeNotifier {
                   ),
                 ),
 
-                const SizedBox(height: 10),
+                const SizedBox(height: 20),
 
               ],
             ),
@@ -1105,7 +1106,7 @@ class DriverHomeProvider extends ChangeNotifier {
                     ],
                   ),
 
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 20),
                 ],
               ),
             );

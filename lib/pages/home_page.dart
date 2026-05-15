@@ -25,21 +25,6 @@ class _HomepageState extends State<Homepage> {
       provider.getCurrentLocation();
     });
 
-    // Future.microtask(() async {
-    //   await context.read<OrderProvider>().addOrder(
-    //     OrderModel(
-    //       userName: "Auto Test",
-    //       userPhone: "9999999999",
-    //       pickup: "A",
-    //       dropAddress: "B",
-    //       fare: 100,
-    //       pickupTime: "time",
-    //       dropTime: "",
-    //       status: "complete",
-    //       steps: [],
-    //     ),
-    //   );
-    // });
   }
 
   @override
